@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">KBLimit Straight-RGBA Lossless PNG Pipeline vs HTML5 Canvas 2D Premultiplied Alpha</title>
+  <desc id="desc">Technical comparison showing how standard HTML5 Canvas 2D premultiplied alpha alters semi-transparent alpha 17 RGB channels and zeroes alpha 0 RGB channels, whereas KBLimit decodes and encodes straight RGBA in a UPNG.js Web Worker with zero pixel differences.</desc>
+  <rect width="880" height="420" rx="16" fill="#f8fafc"/>
+  <rect x="12" y="12" width="856" height="396" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="40" y="50" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="20" font-weight="700" fill="#0f172a">Straight-RGBA Lossless PNG vs. HTML5 Canvas 2D Premultiplied Alpha</text>
+  <text x="40" y="74" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" fill="#475569">Why many browser PNG compressors silently alter transparent pixels—and how KBLimit’s Web Worker preserves every RGBA channel bit-exactly.</text>
+
+  <!-- Left column: Standard Canvas 2D -->
+  <rect x="40" y="102" width="388" height="278" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="60" y="130" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Standard HTML5 Canvas 2D Pipeline</text>
+  <text x="60" y="150" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" fill="#7f1d1d">drawImage() -&gt; Premultiplied Buffer -&gt; toBlob('image/png')</text>
+
+  <rect x="60" y="168" width="348" height="42" rx="6" fill="#ffffff" stroke="#fecaca"/>
+  <text x="72" y="185" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Opaque (A=255):</text>
+  <text x="72" y="202" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" fill="#334155">Usually preserved (0 division loss)</text>
+
+  <rect x="60" y="218" width="348" height="42" rx="6" fill="#ffffff" stroke="#fecaca"/>
+  <text x="72" y="235" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Low Alpha (A=17, RGB 213,147,91):</text>
+  <text x="72" y="252" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" fill="#991b1b">Quantization drift from (RGB * 17 / 255) round-trip</text>
+
+  <rect x="60" y="268" width="348" height="42" rx="6" fill="#ffffff" stroke="#fecaca"/>
+  <text x="72" y="285" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">Transparent (A=0, RGB 213,77,149):</text>
+  <text x="72" y="302" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" fill="#991b1b">RGB channels wiped to (0, 0, 0, 0)</text>
+
+  <text x="60" y="342" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600" fill="#991b1b">Result: Hidden color halos on game/UI textures</text>
+  <text x="60" y="360" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" fill="#7f1d1d">and non-identical RGBA pixels after "lossless" save.</text>
+
+  <!-- Right column: KBLimit UPNG Worker -->
+  <rect x="452" y="102" width="388" height="278" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="472" y="130" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" font-weight="700" fill="#15803d">KBLimit UPNG.js Web Worker Pipeline</text>
+  <text x="472" y="150" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" fill="#166534">ArrayBuffer -&gt; UPNG.decode() -&gt; Straight RGBA -&gt; UPNG.encode()</text>
+
+  <rect x="472" y="168" width="348" height="42" rx="6" fill="#ffffff" stroke="#bbf7d0"/>
+  <text x="484" y="185" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Opaque (A=255) &amp; Mid Alpha (A=128):</text>
+  <text x="484" y="202" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" fill="#166534">0 pixel diffs — bit-exact RGBA preserved</text>
+
+  <rect x="472" y="218" width="348" height="42" rx="6" fill="#ffffff" stroke="#bbf7d0"/>
+  <text x="484" y="235" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" font-weight="700" fill="#15803d">Low Alpha (A=17, RGB 213,147,91):</text>
+  <text x="484" y="252" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" fill="#166534">0 pixel diffs — exact (213, 147, 91, 17) retained</text>
+
+  <rect x="472" y="268" width="348" height="42" rx="6" fill="#ffffff" stroke="#bbf7d0"/>
+  <text x="484" y="285" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" font-weight="700" fill="#15803d">Transparent (A=0, RGB 213,77,149):</text>
+  <text x="484" y="302" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" fill="#166534">0 pixel diffs — exact (213, 77, 149, 0) retained</text>
+
+  <text x="472" y="342" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600" fill="#15803d">Result: Verified 0/16,384 pixel diffs on 128x128 fixture</text>
+  <text x="472" y="360" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" fill="#166534">plus byte-identical original retention if already optimal.</text>
+</svg>

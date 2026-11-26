@@ -1,0 +1,15 @@
+{
+  "name": "kblimit-research",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproducible browser-local image encoding, PNG straight-RGBA transparency, and WebP/AVIF/JPEG benchmark datasets and verification fixtures.",
+  "type": "module",
+  "scripts": {
+    "reproduce:study1": "node research/png-straight-rgba/methodology/reproduce-pixel-diff.mjs",
+    "reproduce:study2": "node research/webp-avif-jpg/methodology/reproduce-study2.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1",
+    "upng-js": "^2.1.0"
+  }
+}

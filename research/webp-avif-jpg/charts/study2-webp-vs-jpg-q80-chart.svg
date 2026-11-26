@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-labelledby="study2-title study2-desc">
+  <title id="study2-title">KBLimit Study #2: Browser-Native JPEG vs. WebP File Size at Quality 80% (Chromium 158)</title>
+  <desc id="study2-desc">Verified byte-size comparison across 6 fixtures at Quality 80%: WebP beat JPEG on illustrations (17.0 KB vs 37.9 KB), smooth gradients (7.7 KB vs 19.0 KB), text UI (79.4 KB vs 120.1 KB), and kept transparency on sample-alpha.png, while native JPEG was slightly smaller and 8 to 10x faster on photographs. Native canvas.toBlob AVIF encoding was unsupported and excluded.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .border { fill: none; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font: 700 18px system-ui, -apple-system, Segoe UI, sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 12.5px system-ui, -apple-system, Segoe UI, sans-serif; fill: #475569; }
+      .label { font: 600 13px system-ui, -apple-system, Segoe UI, sans-serif; fill: #0f172a; }
+      .sub { font: 400 11.5px system-ui, -apple-system, Segoe UI, sans-serif; fill: #64748b; }
+      .val { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #1e293b; }
+      .legend { font: 600 12px system-ui, -apple-system, Segoe UI, sans-serif; fill: #334155; }
+      .note { font: 500 11.5px system-ui, -apple-system, Segoe UI, sans-serif; fill: #334155; }
+      .footer { font: 500 11px system-ui, -apple-system, Segoe UI, sans-serif; fill: #64748b; }
+      .track { fill: #f1f5f9; }
+      .bar-jpg { fill: #2563eb; }
+      .bar-webp { fill: #0d9488; }
+      .callout-bg { fill: #fff7ed; stroke: #fdba74; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="520" rx="12" class="bg" />
+  <rect x="1" y="1" width="918" height="518" rx="12" class="border" />
+
+  <!-- Header -->
+  <text x="28" y="38" class="title">KBLimit Study #2: Browser-Native JPEG vs. WebP Savings (Quality 80%)</text>
+  <text x="28" y="58" class="subtitle">Measured 2026-11-25 in Headless Chromium 158.0.8127.37 (canvas.toBlob) · 6 fixtures · Bar length = % of source file size remaining (shorter is smaller)</text>
+
+  <!-- Legend -->
+  <rect x="28" y="74" width="14" height="10" rx="2" class="bar-jpg" />
+  <text x="48" y="83" class="legend">JPEG (q=80)</text>
+  <rect x="148" y="74" width="14" height="10" rx="2" class="bar-webp" />
+  <text x="168" y="83" class="legend">WebP (q=80)</text>
+  <rect x="278" y="74" width="14" height="10" rx="2" class="track" stroke="#cbd5e1" />
+  <text x="298" y="83" class="legend">100% = Original Source Size</text>
+
+  <!-- Row 1: Photograph (1,028,663 B -> JPG 479,755 B 46.6% / WebP 505,776 B 49.2%) -->
+  <text x="28" y="122" class="label">Photograph (1600×1200)</text>
+  <text x="28" y="138" class="sub">Source JPG: 1,028,663 B</text>
+  <rect x="230" y="109" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="109" width="205" height="14" rx="3" class="bar-jpg" />
+  <text x="682" y="120" class="val">479.8 KB (−53.4% · 31.3 ms)</text>
+  <rect x="230" y="128" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="128" width="216" height="14" rx="3" class="bar-webp" />
+  <text x="682" y="139" class="val">505.8 KB (−50.8% · 315.8 ms)</text>
+
+  <!-- Row 2: High-Detail Photo (5,560,324 B -> JPG 2,271,246 B 40.8% / WebP 2,467,290 B 44.4%) -->
+  <text x="28" y="176" class="label">High-Detail Photo (3600×2700)</text>
+  <text x="28" y="192" class="sub">Source JPG: 5,560,324 B</text>
+  <rect x="230" y="163" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="163" width="180" height="14" rx="3" class="bar-jpg" />
+  <text x="682" y="174" class="val">2,271 KB (−59.2% · 178.9 ms)</text>
+  <rect x="230" y="182" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="182" width="195" height="14" rx="3" class="bar-webp" />
+  <text x="682" y="193" class="val">2,467 KB (−55.6% · 1,639 ms)</text>
+
+  <!-- Row 3: Flat Illustration (61,726 B -> JPG 38,831 B 62.9% / WebP 17,362 B 28.1%) -->
+  <text x="28" y="230" class="label">Flat Illustration (1200×800)</text>
+  <text x="28" y="246" class="sub">Source PNG: 61,726 B</text>
+  <rect x="230" y="217" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="217" width="277" height="14" rx="3" class="bar-jpg" />
+  <text x="682" y="228" class="val">38.8 KB (−37.1% · 10.5 ms)</text>
+  <rect x="230" y="236" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="236" width="124" height="14" rx="3" class="bar-webp" />
+  <text x="682" y="247" class="val">17.4 KB (−71.9% · 65.7 ms)</text>
+
+  <!-- Row 4: Smooth Gradient (1,063,272 B -> JPG 19,434 B 1.8% / WebP 7,858 B 0.7%) -->
+  <text x="28" y="284" class="label">Smooth Gradient (1280×720)</text>
+  <text x="28" y="300" class="sub">Source PNG: 1,063,272 B</text>
+  <rect x="230" y="271" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="271" width="14" height="14" rx="3" class="bar-jpg" />
+  <text x="682" y="282" class="val">19.4 KB (−98.2% · 10.2 ms)</text>
+  <rect x="230" y="290" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="290" width="8" height="14" rx="3" class="bar-webp" />
+  <text x="682" y="301" class="val">7.9 KB (−99.3% · 67.9 ms)</text>
+
+  <!-- Row 5: Text-Heavy UI Graphic (134,020 B -> JPG 123,013 B 91.8% / WebP 81,354 B 60.7%) -->
+  <text x="28" y="338" class="label">Text-Heavy UI (1200×800)</text>
+  <text x="28" y="354" class="sub">Source PNG: 134,020 B</text>
+  <rect x="230" y="325" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="325" width="404" height="14" rx="3" class="bar-jpg" />
+  <text x="682" y="336" class="val">123.0 KB (−8.2% · 10.5 ms)</text>
+  <rect x="230" y="344" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="344" width="267" height="14" rx="3" class="bar-webp" />
+  <text x="682" y="355" class="val">81.4 KB (−39.3% · 82.4 ms)</text>
+
+  <!-- Row 6: Transparent Graphic (628,654 B -> JPG 67,721 B 10.8% [alpha flattened] / WebP 83,684 B 13.3% [alpha kept]) -->
+  <text x="28" y="392" class="label">Transparent PNG (1024×768)</text>
+  <text x="28" y="408" class="sub">Source PNG: 628,654 B (Alpha)</text>
+  <rect x="230" y="379" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="379" width="48" height="14" rx="3" class="bar-jpg" />
+  <text x="682" y="390" class="val">67.7 KB (Alpha flattened)</text>
+  <rect x="230" y="398" width="440" height="14" rx="3" class="track" />
+  <rect x="230" y="398" width="59" height="14" rx="3" class="bar-webp" />
+  <text x="682" y="409" class="val">83.7 KB (Alpha preserved)</text>
+
+  <!-- Explicit AVIF Limitation Callout -->
+  <rect x="28" y="432" width="864" height="46" rx="8" class="callout-bg" />
+  <text x="42" y="451" class="note">AVIF Encoder Limitation: Native canvas.toBlob("image/avif") is unsupported in Chromium 158.0.8127.37 and silently falls back to image/png.</text>
+  <text x="42" y="468" class="note">All 24 AVIF rows are recorded as encoderSupported: false in the dataset — PNG fallback bytes are never presented as AVIF measurements.</text>
+
+  <!-- Attribution Footer -->
+  <text x="28" y="501" class="footer">Source: KBLimit Study #2 (https://kblimit.com/studies/webp-vs-avif-vs-jpg/) · Machine-readable JSON &amp; CSV datasets available under reproducible methodology v1.0.0</text>
+</svg>

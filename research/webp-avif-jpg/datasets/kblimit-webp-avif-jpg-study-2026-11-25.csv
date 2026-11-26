@@ -1,0 +1,73 @@
+fixture_id,category,source_format,orig_width,orig_height,original_bytes,has_transparency,output_format,quality,encoder_supported,output_width,output_height,output_bytes,compression_percent,encode_time_ms,decode_time_ms,transparency_preserved,methodology_version,generated_date
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,JPEG,50,true,1600,1200,182501,82.3,29.5,1.2,false,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,JPEG,70,true,1600,1200,323376,68.6,32.2,1.4,false,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,JPEG,80,true,1600,1200,479755,53.4,31.3,2.2,false,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,JPEG,90,true,1600,1200,756678,26.4,68.2,2.4,false,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,WebP,50,true,1600,1200,295670,71.3,335.2,1.9,false,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,WebP,70,true,1600,1200,397558,61.4,336.6,2.7,false,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,WebP,80,true,1600,1200,505776,50.8,315.8,5.1,false,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,WebP,90,true,1600,1200,740884,28,341.4,2.6,false,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,AVIF,50,false,,,,,,,,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,AVIF,70,false,,,,,,,,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,AVIF,80,false,,,,,,,,1.0.0,2026-11-25
+photo-1600x1200,"Photograph",JPG,1600,1200,1028663,false,AVIF,90,false,,,,,,,,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,JPEG,50,true,3600,2700,873566,84.3,163.5,2.6,false,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,JPEG,70,true,3600,2700,1552751,72.1,138.2,26.3,false,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,JPEG,80,true,3600,2700,2271246,59.2,178.9,6.1,false,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,JPEG,90,true,3600,2700,3518132,36.7,208.2,4.7,false,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,WebP,50,true,3600,2700,1431636,74.3,1433.2,4,false,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,WebP,70,true,3600,2700,1959552,64.8,1657.7,7.6,false,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,WebP,80,true,3600,2700,2467290,55.6,1639,6.1,false,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,WebP,90,true,3600,2700,3662274,34.1,1700.1,9.4,false,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,AVIF,50,false,,,,,,,,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,AVIF,70,false,,,,,,,,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,AVIF,80,false,,,,,,,,1.0.0,2026-11-25
+photo-highdetail-4000x3000,"High-Detail Photograph",JPG,3600,2700,5560324,false,AVIF,90,false,,,,,,,,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,JPEG,50,true,1200,800,27484,55.5,59.6,4.3,false,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,JPEG,70,true,1200,800,33140,46.3,16.3,1,false,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,JPEG,80,true,1200,800,38831,37.1,10.5,3.1,false,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,JPEG,90,true,1200,800,50360,18.4,9.7,2.5,false,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,WebP,50,true,1200,800,13248,78.5,70,1.4,false,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,WebP,70,true,1200,800,15050,75.6,64.2,1.3,false,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,WebP,80,true,1200,800,17362,71.9,65.7,1.1,false,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,WebP,90,true,1200,800,22656,63.3,68.1,1.3,false,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,AVIF,50,false,,,,,,,,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,AVIF,70,false,,,,,,,,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,AVIF,80,false,,,,,,,,1.0.0,2026-11-25
+illustration-1200x800,"Illustration",PNG,1200,800,61726,false,AVIF,90,false,,,,,,,,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,JPEG,50,true,1280,720,9168,99.1,11.1,1.3,false,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,JPEG,70,true,1280,720,12922,98.8,11.2,1.2,false,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,JPEG,80,true,1280,720,19434,98.2,10.2,1.2,false,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,JPEG,90,true,1280,720,34747,96.7,10.4,1.2,false,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,WebP,50,true,1280,720,5620,99.5,66.2,1.3,false,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,WebP,70,true,1280,720,6520,99.4,69.2,1.4,false,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,WebP,80,true,1280,720,7858,99.3,67.9,1.4,false,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,WebP,90,true,1280,720,12686,98.8,75.7,1.5,false,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,AVIF,50,false,,,,,,,,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,AVIF,70,false,,,,,,,,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,AVIF,80,false,,,,,,,,1.0.0,2026-11-25
+gradient-1280x720,"Gradient",PNG,1280,720,1063272,false,AVIF,90,false,,,,,,,,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,JPEG,50,true,1200,800,80030,40.3,11.5,1.4,false,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,JPEG,70,true,1200,800,102816,23.3,10.8,1.5,false,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,JPEG,80,true,1200,800,123013,8.2,10.5,3.1,false,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,JPEG,90,true,1200,800,162750,-21.4,11.9,1.7,false,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,WebP,50,true,1200,800,61018,54.5,82.6,1.5,false,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,WebP,70,true,1200,800,70328,47.5,81.8,1.5,false,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,WebP,80,true,1200,800,81354,39.3,82.4,1.4,false,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,WebP,90,true,1200,800,106490,20.5,87.5,1.4,false,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,AVIF,50,false,,,,,,,,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,AVIF,70,false,,,,,,,,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,AVIF,80,false,,,,,,,,1.0.0,2026-11-25
+text-ui-1200x800,"Text-Heavy Graphic",PNG,1200,800,134020,false,AVIF,90,false,,,,,,,,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,JPEG,50,true,1024,768,30065,95.2,14.8,2,false,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,JPEG,70,true,1024,768,47749,92.4,11,1.9,false,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,JPEG,80,true,1024,768,67721,89.2,11.2,0.9,false,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,JPEG,90,true,1024,768,116123,81.5,12,1.1,false,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,WebP,50,true,1024,768,42474,93.2,220.2,3.6,true,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,WebP,70,true,1024,768,60408,90.4,162.3,1.2,true,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,WebP,80,true,1024,768,83684,86.7,169.3,3.1,true,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,WebP,90,true,1024,768,130178,79.3,174.2,1.6,true,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,AVIF,50,false,,,,,,,,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,AVIF,70,false,,,,,,,,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,AVIF,80,false,,,,,,,,1.0.0,2026-11-25
+transparent-alpha-png,"Transparent Graphic",PNG,1024,768,628654,true,AVIF,90,false,,,,,,,,1.0.0,2026-11-25

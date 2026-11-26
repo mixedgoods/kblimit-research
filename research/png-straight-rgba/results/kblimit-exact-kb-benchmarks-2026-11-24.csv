@@ -1,0 +1,13 @@
+run_id,sample_file,source_format,original_bytes,orig_width,orig_height,target_kb,binary_cap_bytes,decimal_cap_bytes,output_bytes,final_width,final_height,scaling_needed,codec_detail,time_ms,target_met_binary_kib,target_met_decimal_kb,warning_shown
+1,sample-photo.jpg,JPG,1028663,1600,1200,20,20480,20000,20218,787,590,true,JPG Quality 42%,1122,true,false,false
+2,sample-photo.jpg,JPG,1028663,1600,1200,50,51200,50000,49925,1245,933,true,JPG Quality 33%,405,true,true,false
+3,sample-photo.jpg,JPG,1028663,1600,1200,100,102400,100000,100327,1600,1200,false,JPG Quality 30%,870,true,false,false
+4,large-photo.jpg,JPG,5560324,3600,2700,50,51200,50000,50307,1620,1215,true,JPG Quality 38%,1677,true,false,false
+5,large-photo.jpg,JPG,5560324,3600,2700,100,102400,100000,101487,1829,1372,true,JPG Quality 47%,1570,true,false,false
+6,large-photo.jpg,JPG,5560324,3600,2700,200,204800,200000,199264,2587,1940,true,JPG Quality 35%,2095,true,true,false
+7,sample-alpha.png,PNG,628654,1024,768,50,51200,50000,45967,860,645,true,"Lossy PNG (32-color, alpha kept)",2454,true,true,true
+8,sample-alpha.png,PNG,628654,1024,768,100,102400,100000,98741,1024,768,false,"Lossy PNG (48-color, alpha kept)",1931,true,true,false
+9,real-sample.heic,HEIC,718114,1280,854,100,102400,100000,101924,1075,717,true,"HEIC->JPG Quality 38% (single pass)",1062,true,false,false
+10,sample-image.webp,WebP,524656,1280,960,50,51200,50000,50530,902,677,true,WebP Quality 53%,1384,true,false,false
+11,large-photo.jpg,JPG,5560324,3600,2700,1,1024,1000,1319,288,216,true,"JPG Quality 10% (Limit 1.00 KB exceeded)",2308,false,false,true
+12,sample-alpha.png,PNG,628654,1024,768,1,1024,1000,983,85,64,true,"Lossy PNG (24-color, alpha kept, banding warning)",2489,true,true,true
